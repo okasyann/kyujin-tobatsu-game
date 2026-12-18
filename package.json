@@ -1,0 +1,9 @@
+{
+  "name": "giant-battle-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "巨人討伐 オンライン中継サーバー",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
